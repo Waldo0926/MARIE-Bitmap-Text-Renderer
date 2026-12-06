@@ -13,7 +13,7 @@ A post-course low-level graphics project demonstrating **MARIE assembly, indirec
 
 ## Core idea
 
-A MARIE-style display exposes 256 memory words (`0x0F00`–`0x0FFF`) as a 16×16 framebuffer. A 4×8 bitmap glyph therefore contains 32 pixels. Rendering becomes a pointer-copy problem:
+A MARIE-style display exposes 256 memory words (`0x0F00` to `0x0FFF`) as a 16×16 framebuffer. A 4×8 bitmap glyph therefore contains 32 pixels. Rendering becomes a pointer-copy problem:
 
 ```text
 4x8 glyph data
@@ -32,7 +32,7 @@ At the end of each four-pixel glyph row, the destination pointer advances anothe
 ## What's included
 
 - `assembly/renderer.mas`: a clean, standalone MARIE core example that clears the display and paints a glyph using indirect addressing;
-- `font/glyphs.json`: an original 4×8 A–Z bitmap font;
+- `font/glyphs.json`: an original 4×8 A to Z bitmap font;
 - `src/reference_renderer.py`: executable Python reference model for six-character, two-row text layout;
 - `scripts/generate_font_data.py`: converts the JSON font into MARIE `HEX` data words;
 - `scripts/render_demo.py`: renders `HELLO` as a deterministic ASCII framebuffer;
